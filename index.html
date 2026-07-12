@@ -198,7 +198,9 @@
        Deep Adriatic at golden hour — the navy is the sea at depth,
        warmed with a terracotta-tinged overlay toward the horizon.  */
     .hero {
-      height: 100vh;
+      /* Account for fixed header so hero doesn't force page taller than viewport */
+      min-height: calc(100vh - var(--nav-h));
+      height: auto;
       position: relative;
       overflow: hidden;
       background: var(--navy);
